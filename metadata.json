@@ -1,0 +1,8 @@
+{
+  "name": "CineVerse - Cinematic Movie Recommendations & Watchlist",
+  "description": "Discover cinematic masterpieces tailored by genre, actors, or title with instant trailers, streaming platform links, upcoming theater releases, and custom watchlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

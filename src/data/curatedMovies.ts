@@ -1,0 +1,581 @@
+import { Movie, UpcomingMovie } from '../types/movie';
+import heroMidnight from '../assets/images/hero_midnight_cinema_1797480769283.jpg';
+import heroVisual from '../assets/images/hero_cinematic_banner_1790692854785.jpg';
+import duneVisual from '../assets/images/upcoming_dune_odyssey_1790692869732.jpg';
+import noirVisual from '../assets/images/upcoming_noir_detective_1790692883802.jpg';
+import epicVisual from '../assets/images/epic_historical_cinema_1790693464153.jpg';
+import posterScifi from '../assets/images/poster_scifi_odyssey_1797480767411.jpg';
+import posterNoir from '../assets/images/poster_crimson_thriller_1797480767518.jpg';
+import posterRoyal from '../assets/images/poster_royal_drama_1797480769550.jpg';
+
+export { heroMidnight, heroVisual, duneVisual, noirVisual, epicVisual, posterScifi, posterNoir, posterRoyal };
+
+export const REGIONS_LIST = [
+  { id: 'All', label: 'All Cinema' },
+  { id: 'Hollywood', label: 'Hollywood' },
+  { id: 'Bollywood', label: 'Bollywood' },
+  { id: 'Kollywood', label: 'Kollywood' },
+  { id: 'Tollywood', label: 'Tollywood' },
+  { id: 'Malayalam', label: 'Malayalam' },
+  { id: 'Korean', label: 'Korean' },
+  { id: 'Japanese', label: 'Japanese' },
+  { id: 'International', label: 'International' }
+];
+
+export const LANGUAGES_LIST = [
+  { code: 'All', label: 'All Languages' },
+  { code: 'en', label: 'English' },
+  { code: 'hi', label: 'Hindi' },
+  { code: 'ta', label: 'Tamil' },
+  { code: 'te', label: 'Telugu' },
+  { code: 'ml', label: 'Malayalam' },
+  { code: 'ko', label: 'Korean' },
+  { code: 'ja', label: 'Japanese' }
+];
+
+export const GENRES_LIST = [
+  'All',
+  'Sci-Fi',
+  'Action',
+  'Thriller',
+  'Drama',
+  'Crime',
+  'Mystery',
+  'Fantasy',
+  'Romance',
+  'Animation',
+  'Comedy',
+  'Horror',
+  'Adventure',
+  'History'
+];
+
+export const POPULAR_ACTORS = [
+  'Kamal Haasan',
+  'Thalapathy Vijay',
+  'Fahadh Faasil',
+  'Aamir Khan',
+  'Ram Charan',
+  'Leonardo DiCaprio',
+  'Cillian Murphy',
+  'Zendaya',
+  'Timothée Chalamet',
+  'Florence Pugh',
+  'Christian Bale',
+  'Ryan Gosling',
+  'Lily James',
+  'Song Kang-ho'
+];
+
+export const POPULAR_DIRECTORS = [
+  'Christopher Nolan',
+  'Denis Villeneuve',
+  'Lokesh Kanagaraj',
+  'S. S. Rajamouli',
+  'Mani Ratnam',
+  'Bong Joon Ho',
+  'Hayao Miyazaki',
+  'Park Chan-wook',
+  'Kenneth Branagh'
+];
+
+export const POPULAR_SEED_MOVIES = [
+  'Cinderella',
+  'Dune: Part Two',
+  'Vikram',
+  'RRR',
+  'Oppenheimer',
+  'Manjummel Boys',
+  'Parasite',
+  'Spirited Away',
+  'Inception',
+  '3 Idiots',
+  'Leo',
+  'Oldboy'
+];
+
+export const CURATED_MOVIES: Movie[] = [
+  {
+    id: 'tmdb-693134',
+    tmdbId: 693134,
+    title: 'Dune: Part Two',
+    year: 2024,
+    releaseDate: '2024-03-01',
+    genres: ['Sci-Fi', 'Adventure', 'Action', 'Drama'],
+    director: 'Denis Villeneuve',
+    directorId: 137427,
+    writers: ['Denis Villeneuve', 'Jon Spaihts'],
+    cast: ['Timothée Chalamet', 'Zendaya', 'Rebecca Ferguson', 'Javier Bardem', 'Florence Pugh'],
+    productionCompanies: ['Legendary Pictures', 'Warner Bros. Pictures'],
+    synopsis: 'Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, he endeavors to prevent a terrible future.',
+    runtime: '2h 46m',
+    imdbRating: 8.5,
+    rottenTomatoes: 92,
+    maturityRating: 'PG-13',
+    trailerYoutubeId: 'Way9Dexny3w',
+    backdrop: duneVisual,
+    poster: posterScifi,
+    tagline: 'Long live the fighters.',
+    awards: 'Academy Award Winner (Best Sound & Visual Effects)',
+    region: 'Hollywood',
+    originalLanguage: 'English',
+    trendingRank: 1,
+    isPopularThisWeek: true,
+    isNewRelease: true,
+    isTopRated: true,
+    isRecentlyReleased: true,
+    similarMovieIds: ['tmdb-157336', 'tmdb-335984'],
+    streamingOptions: [
+      { platform: 'Max', type: 'Subscription', quality: '4K HDR', url: 'https://play.max.com/search?q=Dune%20Part%20Two' },
+      { platform: 'Apple TV+', type: 'Rent/Buy', quality: 'Dolby Atmos', url: 'https://tv.apple.com/search?term=Dune%20Part%20Two' },
+      { platform: 'Prime Video', type: 'Rent/Buy', quality: '4K HDR', url: 'https://www.amazon.com/s?k=Dune+Part+Two+movie&i=instant-video' }
+    ],
+    whyRecommended: 'Colossal modern sci-fi with peerless sound design, sweeping desert cinematography, and gripping mythic tension.'
+  },
+  {
+    id: 'tmdb-743563',
+    tmdbId: 743563,
+    title: 'Vikram',
+    originalTitle: 'விக்ரம்',
+    year: 2022,
+    releaseDate: '2022-06-03',
+    genres: ['Action', 'Thriller', 'Crime'],
+    director: 'Lokesh Kanagaraj',
+    directorId: 1752679,
+    writers: ['Lokesh Kanagaraj', 'Rathna Kumar'],
+    cast: ['Kamal Haasan', 'Vijay Sethupathi', 'Fahadh Faasil', 'Suriya'],
+    productionCompanies: ['Raaj Kamal Films International'],
+    synopsis: 'A special investigator is assigned a case of serial killings carried out by a masked vigilante group, uncovering a sprawling narcotics empire and the legendary operative Vikram.',
+    runtime: '2h 54m',
+    imdbRating: 8.3,
+    rottenTomatoes: 95,
+    maturityRating: 'PG-13',
+    trailerYoutubeId: 'OKBMCL-gP3I',
+    backdrop: epicVisual,
+    poster: posterNoir,
+    tagline: 'Once upon a time, there lived a ghost.',
+    awards: 'Filmfare Award Winner · LCU Flagship',
+    region: 'Kollywood',
+    originalLanguage: 'Tamil',
+    trendingRank: 2,
+    isPopularThisWeek: true,
+    isTopRated: true,
+    similarMovieIds: ['tmdb-949229', 'tmdb-155'],
+    streamingOptions: [
+      { platform: 'Disney+', type: 'Subscription', quality: '4K HDR', url: 'https://www.disneyplus.com/search?q=Vikram' },
+      { platform: 'Prime Video', type: 'Rent/Buy', quality: 'Dolby Atmos', url: 'https://www.amazon.com/s?k=Vikram+movie&i=instant-video' }
+    ],
+    whyRecommended: 'The flagship of the Lokesh Cinematic Universe with Kamal Haasan, Fahadh Faasil, and Anirudh’s roaring score.'
+  },
+  {
+    id: 'tmdb-579974',
+    tmdbId: 579974,
+    title: 'RRR',
+    originalTitle: 'రౌద్రం రణం రుధిరం',
+    year: 2022,
+    releaseDate: '2022-03-24',
+    genres: ['Action', 'Drama', 'Adventure'],
+    director: 'S. S. Rajamouli',
+    directorId: 147021,
+    writers: ['V. Vijayendra Prasad', 'S. S. Rajamouli'],
+    cast: ['N. T. Rama Rao Jr.', 'Ram Charan', 'Alia Bhatt', 'Ajay Devgn'],
+    productionCompanies: ['DVV Entertainment'],
+    synopsis: 'A fearless revolutionary and an officer in the British force forge an intense friendship before joining forces against imperial tyranny in 1920s India.',
+    runtime: '3h 07m',
+    imdbRating: 7.8,
+    rottenTomatoes: 95,
+    maturityRating: 'PG-13',
+    trailerYoutubeId: 'f_vbAtFSEc0',
+    backdrop: epicVisual,
+    poster: posterRoyal,
+    tagline: 'Rise. Roar. Revolt.',
+    awards: 'Academy Award Winner — Best Original Song (Naatu Naatu)',
+    region: 'Tollywood',
+    originalLanguage: 'Telugu',
+    trendingRank: 3,
+    isPopularThisWeek: true,
+    similarMovieIds: ['tmdb-350312', 'tmdb-660046'],
+    streamingOptions: [
+      { platform: 'Netflix', type: 'Subscription', quality: '4K HDR', url: 'https://www.netflix.com/search?q=RRR' }
+    ],
+    whyRecommended: 'A maximalist triumph of pure cinema featuring fire-and-water mythology and breathtaking kinetic choreography.'
+  },
+  {
+    id: 'tmdb-150689',
+    tmdbId: 150689,
+    title: 'Cinderella',
+    year: 2015,
+    releaseDate: '2015-03-13',
+    genres: ['Fantasy', 'Romance', 'Drama', 'Family'],
+    director: 'Kenneth Branagh',
+    directorId: 11181,
+    writers: ['Chris Weitz'],
+    cast: ['Lily James', 'Cate Blanchett', 'Richard Madden', 'Helena Bonham Carter'],
+    productionCompanies: ['Walt Disney Pictures'],
+    synopsis: 'When her father unexpectedly dies, young Ella finds herself at the mercy of her cruel stepmother and stepsisters. Resolved to have courage and be kind, a chance encounter changes her destiny forever.',
+    runtime: '1h 45m',
+    imdbRating: 7.0,
+    rottenTomatoes: 84,
+    maturityRating: 'PG',
+    trailerYoutubeId: '20DF6U1HcGQ',
+    backdrop: heroMidnight,
+    poster: posterRoyal,
+    tagline: 'Midnight is just the beginning.',
+    awards: 'Academy Award Nominee — Best Costume Design',
+    region: 'Hollywood',
+    originalLanguage: 'English',
+    trendingRank: 4,
+    isPopularThisWeek: true,
+    similarMovieIds: ['tmdb-666277', 'tmdb-129'],
+    streamingOptions: [
+      { platform: 'Disney+', type: 'Subscription', quality: '4K HDR', url: 'https://www.disneyplus.com/search?q=Cinderella' },
+      { platform: 'Apple TV+', type: 'Rent/Buy', quality: '4K HDR', url: 'https://tv.apple.com/search?term=Cinderella' },
+      { platform: 'Prime Video', type: 'Rent/Buy', quality: 'HD', url: 'https://www.amazon.com/s?k=Cinderella+2015+movie&i=instant-video' }
+    ],
+    whyRecommended: 'Kenneth Branagh’s enchanting live-action classic with luminous costume design and Cate Blanchett’s unforgettable poise.'
+  },
+  {
+    id: 'tmdb-872585',
+    tmdbId: 872585,
+    title: 'Oppenheimer',
+    year: 2023,
+    releaseDate: '2023-07-21',
+    genres: ['Drama', 'History', 'Thriller'],
+    director: 'Christopher Nolan',
+    directorId: 525,
+    writers: ['Christopher Nolan'],
+    cast: ['Cillian Murphy', 'Emily Blunt', 'Matt Damon', 'Robert Downey Jr.', 'Florence Pugh'],
+    productionCompanies: ['Syncopy', 'Universal Pictures'],
+    synopsis: 'The story of American scientist J. Robert Oppenheimer and his pivotal role in leading the Manhattan Project during World War II.',
+    runtime: '3h 00m',
+    imdbRating: 8.9,
+    rottenTomatoes: 93,
+    maturityRating: 'R',
+    trailerYoutubeId: 'uYPbbksJxIg',
+    backdrop: heroVisual,
+    poster: posterNoir,
+    tagline: 'The world forever changes.',
+    awards: '7 Academy Awards including Best Picture & Best Director',
+    region: 'Hollywood',
+    originalLanguage: 'English',
+    trendingRank: 5,
+    isPopularThisWeek: true,
+    isTopRated: true,
+    similarMovieIds: ['tmdb-27205', 'tmdb-157336'],
+    streamingOptions: [
+      { platform: 'Prime Video', type: 'Subscription', quality: '4K HDR', url: 'https://www.amazon.com/s?k=Oppenheimer+movie&i=instant-video' },
+      { platform: 'Apple TV+', type: 'Rent/Buy', quality: '4K HDR', url: 'https://tv.apple.com/search?term=Oppenheimer' }
+    ],
+    whyRecommended: 'A relentless biographical thriller powered by Cillian Murphy’s haunting intensity and Hoyte van Hoytema’s 70mm IMAX photography.'
+  },
+  {
+    id: 'tmdb-496243',
+    tmdbId: 496243,
+    title: 'Parasite',
+    originalTitle: '기생충',
+    year: 2019,
+    releaseDate: '2019-05-30',
+    genres: ['Thriller', 'Drama', 'Comedy'],
+    director: 'Bong Joon Ho',
+    directorId: 21684,
+    writers: ['Bong Joon Ho', 'Han Jin-won'],
+    cast: ['Song Kang-ho', 'Lee Sun-kyun', 'Cho Yeo-jeong', 'Choi Woo-shik', 'Park So-dam'],
+    productionCompanies: ['Barunson E&A'],
+    synopsis: 'Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.',
+    runtime: '2h 12m',
+    imdbRating: 8.5,
+    rottenTomatoes: 99,
+    maturityRating: 'R',
+    trailerYoutubeId: '5xH0RzeSojI',
+    backdrop: noirVisual,
+    poster: posterNoir,
+    tagline: 'Act like you own the place.',
+    awards: '4 Academy Awards including Best Picture · Palme d’Or',
+    region: 'Korean',
+    originalLanguage: 'Korean',
+    trendingRank: 6,
+    isPopularThisWeek: true,
+    isTopRated: true,
+    similarMovieIds: ['tmdb-670', 'tmdb-534780'],
+    streamingOptions: [
+      { platform: 'Max', type: 'Subscription', quality: '4K HDR', url: 'https://play.max.com/search?q=Parasite' },
+      { platform: 'Apple TV+', type: 'Rent/Buy', quality: 'HD', url: 'https://tv.apple.com/search?term=Parasite' }
+    ],
+    whyRecommended: 'A masterclass in razor-sharp social satire, spatial staging, and escalating suspense.'
+  },
+  {
+    id: 'tmdb-1244594',
+    tmdbId: 1244594,
+    title: 'Manjummel Boys',
+    originalTitle: 'മഞ്ഞുമ്മൽ ബോയ്സ്',
+    year: 2024,
+    releaseDate: '2024-02-22',
+    genres: ['Adventure', 'Thriller', 'Drama'],
+    director: 'Chidambaram',
+    directorId: 2856101,
+    writers: ['Chidambaram'],
+    cast: ['Soubin Shahir', 'Sreenath Bhasi', 'Balu Varghese'],
+    productionCompanies: ['Parava Films'],
+    synopsis: 'A group of friends from Kochi travel to Kodaikanal where a fateful trek into the treacherous Guna Caves sparks an extraordinary real-life rescue.',
+    runtime: '2h 15m',
+    imdbRating: 8.3,
+    rottenTomatoes: 96,
+    maturityRating: 'PG-13',
+    trailerYoutubeId: 'id848Ww1YLo',
+    backdrop: duneVisual,
+    poster: posterScifi,
+    tagline: 'Friendship that defied the abyss.',
+    region: 'Malayalam',
+    originalLanguage: 'Malayalam',
+    isNewRelease: true,
+    isRecentlyReleased: true,
+    isHiddenGem: true,
+    streamingOptions: [
+      { platform: 'Disney+', type: 'Subscription', quality: '4K HDR', url: 'https://www.disneyplus.com/search?q=Manjummel%20Boys' }
+    ],
+    whyRecommended: 'Claustrophobic tension meets soaring brotherhood in Malayalam cinema’s landmark survival drama.'
+  },
+  {
+    id: 'tmdb-20453',
+    tmdbId: 20453,
+    title: '3 Idiots',
+    year: 2009,
+    releaseDate: '2009-12-25',
+    genres: ['Comedy', 'Drama'],
+    director: 'Rajkumar Hirani',
+    directorId: 85686,
+    writers: ['Rajkumar Hirani', 'Abhijat Joshi'],
+    cast: ['Aamir Khan', 'R. Madhavan', 'Sharman Joshi', 'Kareena Kapoor Khan', 'Boman Irani'],
+    productionCompanies: ['Vinod Chopra Films'],
+    synopsis: 'Two friends embark on a quest for a lost college companion who inspired them to chase excellence rather than rote conformity.',
+    runtime: '2h 50m',
+    imdbRating: 8.4,
+    rottenTomatoes: 100,
+    maturityRating: 'PG-13',
+    trailerYoutubeId: 'K0eDlFX9GMc',
+    backdrop: heroMidnight,
+    poster: posterRoyal,
+    tagline: 'All is well.',
+    awards: '3 National Film Awards · 6 Filmfare Awards',
+    region: 'Bollywood',
+    originalLanguage: 'Hindi',
+    isTopRated: true,
+    isPopularThisWeek: true,
+    streamingOptions: [
+      { platform: 'Prime Video', type: 'Subscription', quality: 'HD', url: 'https://www.amazon.com/s?k=3+Idiots+movie&i=instant-video' }
+    ],
+    whyRecommended: 'Beloved Bollywood landmark blending hilarious campus wit with profound empathy.'
+  },
+  {
+    id: 'tmdb-129',
+    tmdbId: 129,
+    title: 'Spirited Away',
+    originalTitle: '千と千尋の神隠し',
+    year: 2001,
+    releaseDate: '2001-07-20',
+    genres: ['Animation', 'Fantasy', 'Adventure', 'Family'],
+    director: 'Hayao Miyazaki',
+    directorId: 608,
+    writers: ['Hayao Miyazaki'],
+    cast: ['Rumi Hiiragi', 'Miyu Irino', 'Mari Natsuki'],
+    productionCompanies: ['Studio Ghibli'],
+    synopsis: 'During her family’s move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches, and spirits where humans are changed into beasts.',
+    runtime: '2h 05m',
+    imdbRating: 8.6,
+    rottenTomatoes: 96,
+    maturityRating: 'PG',
+    trailerYoutubeId: 'ByXuk9QqQkk',
+    backdrop: heroMidnight,
+    poster: posterRoyal,
+    tagline: 'Nothing that happens is ever forgotten.',
+    awards: 'Academy Award Winner for Best Animated Feature',
+    region: 'Japanese',
+    originalLanguage: 'Japanese',
+    isTopRated: true,
+    streamingOptions: [
+      { platform: 'Max', type: 'Subscription', quality: '4K HDR', url: 'https://play.max.com/search?q=Spirited%20Away' },
+      { platform: 'Netflix', type: 'Subscription', quality: 'HD', url: 'https://www.netflix.com/search?q=Spirited%20Away' }
+    ],
+    whyRecommended: 'Studio Ghibli’s hand-drawn miracle of imagination and Joe Hisaishi’s transcendent musical score.'
+  },
+  {
+    id: 'tmdb-534780',
+    tmdbId: 534780,
+    title: 'Andhadhun',
+    originalTitle: 'अंधाधुन',
+    year: 2018,
+    releaseDate: '2018-10-05',
+    genres: ['Thriller', 'Crime', 'Comedy', 'Mystery'],
+    director: 'Sriram Raghavan',
+    directorId: 85712,
+    writers: ['Sriram Raghavan', 'Arijit Biswas'],
+    cast: ['Ayushmann Khurrana', 'Tabu', 'Radhika Apte'],
+    productionCompanies: ['Viacom18 Motion Pictures'],
+    synopsis: 'A series of twisted, darkly comic events overtake a blind pianist when he accidentally witnesses the aftermath of a celebrity murder.',
+    runtime: '2h 19m',
+    imdbRating: 8.2,
+    rottenTomatoes: 98,
+    maturityRating: 'PG-13',
+    trailerYoutubeId: '2iVYI99VGaw',
+    backdrop: noirVisual,
+    poster: posterNoir,
+    tagline: 'He couldn’t see it coming.',
+    awards: '3 National Film Awards',
+    region: 'Bollywood',
+    originalLanguage: 'Hindi',
+    isHiddenGem: true,
+    isTopRated: true,
+    streamingOptions: [
+      { platform: 'Netflix', type: 'Subscription', quality: 'HD', url: 'https://www.netflix.com/search?q=Andhadhun' }
+    ],
+    whyRecommended: 'Wickedly unpredictable neo-noir comedy thriller propelled by Tabu’s magnetic performance.'
+  },
+  {
+    id: 'tmdb-27205',
+    tmdbId: 27205,
+    title: 'Inception',
+    year: 2010,
+    releaseDate: '2010-07-16',
+    genres: ['Sci-Fi', 'Action', 'Thriller', 'Adventure'],
+    director: 'Christopher Nolan',
+    directorId: 525,
+    writers: ['Christopher Nolan'],
+    cast: ['Leonardo DiCaprio', 'Joseph Gordon-Levitt', 'Elliot Page', 'Tom Hardy', 'Cillian Murphy'],
+    productionCompanies: ['Syncopy', 'Legendary Pictures'],
+    synopsis: 'A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO.',
+    runtime: '2h 28m',
+    imdbRating: 8.8,
+    rottenTomatoes: 87,
+    maturityRating: 'PG-13',
+    trailerYoutubeId: 'YoHD9XEInc0',
+    backdrop: noirVisual,
+    poster: posterScifi,
+    tagline: 'Your mind is the scene of the crime.',
+    awards: '4 Academy Awards Winner',
+    region: 'Hollywood',
+    originalLanguage: 'English',
+    isTopRated: true,
+    isPopularThisWeek: true,
+    streamingOptions: [
+      { platform: 'Netflix', type: 'Subscription', quality: '4K HDR', url: 'https://www.netflix.com/search?q=Inception' },
+      { platform: 'Apple TV+', type: 'Rent/Buy', quality: '4K HDR', url: 'https://tv.apple.com/search?term=Inception' }
+    ],
+    whyRecommended: 'Multi-layered dream heist architecture anchored by Leonardo DiCaprio and Hans Zimmer’s brass pulse.'
+  },
+  {
+    id: 'tmdb-660046',
+    tmdbId: 660046,
+    title: 'Ponniyin Selvan: Part I',
+    originalTitle: 'பொன்னியின் செல்வன் பாகம் 1',
+    year: 2022,
+    releaseDate: '2022-09-30',
+    genres: ['Action', 'Adventure', 'Drama', 'History'],
+    director: 'Mani Ratnam',
+    directorId: 83585,
+    writers: ['Mani Ratnam', 'Elango Kumaravel'],
+    cast: ['Vikram', 'Aishwarya Rai Bachchan', 'Karthi', 'Trisha Krishnan'],
+    productionCompanies: ['Madras Talkies', 'Lyca Productions'],
+    synopsis: 'Vandiyathevan rides across the Chola empire carrying secret orders as rival factions and Nandini conspire to claim the golden throne.',
+    runtime: '2h 47m',
+    imdbRating: 7.6,
+    rottenTomatoes: 88,
+    maturityRating: 'PG-13',
+    trailerYoutubeId: 'D4qAQYlgZVM',
+    backdrop: epicVisual,
+    poster: posterRoyal,
+    tagline: 'The Cholas are coming.',
+    awards: 'National Film Award Winner',
+    region: 'Kollywood',
+    originalLanguage: 'Tamil',
+    isPopularThisWeek: true,
+    streamingOptions: [
+      { platform: 'Prime Video', type: 'Subscription', quality: '4K HDR', url: 'https://www.amazon.com/s?k=Ponniyin+Selvan+movie&i=instant-video' }
+    ],
+    whyRecommended: 'Mani Ratnam’s royal Chola saga brought to life with A. R. Rahman’s majestic orchestral compositions.'
+  }
+];
+
+export const UPCOMING_MOVIES: UpcomingMovie[] = [
+  {
+    id: 'dune-messiah-chronicles',
+    title: 'Dune: Messiah',
+    releaseDate: 'December 18, 2026',
+    countdownDays: 2,
+    genres: ['Sci-Fi', 'Adventure', 'Drama'],
+    director: 'Denis Villeneuve',
+    directorId: 137427,
+    cast: ['Timothée Chalamet', 'Zendaya', 'Florence Pugh', 'Anya Taylor-Joy'],
+    synopsis: 'Twelve years into his reign as Emperor, Paul Muad’Dib confronts treacherous conspiracies from the Bene Gesserit and Spacing Guild as the burden of prescience deepens.',
+    anticipationScore: 99,
+    trailerYoutubeId: 'Way9Dexny3w',
+    image: duneVisual,
+    poster: posterScifi,
+    status: 'In Post-Production',
+    format: 'IMAX 70mm',
+    streamingOptions: [
+      { platform: 'Max', type: 'Subscription', quality: '4K HDR', url: 'https://play.max.com/search?q=Dune%20Messiah' }
+    ]
+  },
+  {
+    id: 'neon-vengeance-2049',
+    title: 'The Black Orchid: Midnight in Neo-Tokyo',
+    releaseDate: 'January 22, 2027',
+    countdownDays: 37,
+    genres: ['Mystery', 'Thriller', 'Sci-Fi', 'Crime'],
+    director: 'David Fincher',
+    cast: ['Robert Pattinson', 'Rooney Mara', 'Hiroyuki Sanada', 'Willem Dafoe'],
+    synopsis: 'In a rain-drenched megalopolis where memories can be intercepted and forged, an exiled detective realizes his own recollections of a murder are someone else’s fabrication.',
+    anticipationScore: 97,
+    trailerYoutubeId: 'mqqft2x_Aa4',
+    image: noirVisual,
+    poster: posterNoir,
+    status: 'World Premiere',
+    format: 'Dolby Cinema',
+    streamingOptions: [
+      { platform: 'Netflix', type: 'Subscription', quality: '4K HDR', url: 'https://www.netflix.com/search?q=The%20Black%20Orchid' }
+    ]
+  },
+  {
+    id: 'odyssey-solitude',
+    title: 'Solaris: The Deep Signal',
+    releaseDate: 'February 19, 2027',
+    countdownDays: 65,
+    genres: ['Sci-Fi', 'Mystery', 'Drama'],
+    director: 'Christopher Nolan',
+    directorId: 525,
+    cast: ['Cillian Murphy', 'Lupita Nyong’o', 'Christian Bale', 'Anne Hathaway'],
+    synopsis: 'A deep-space research crew orbiting a sentient oceanic exoplanet encounters haunting manifestations of their deepest memories.',
+    anticipationScore: 98,
+    trailerYoutubeId: 'zSWdZVtXT7E',
+    image: heroMidnight,
+    poster: posterScifi,
+    status: 'Coming to Theaters',
+    format: 'IMAX 70mm',
+    streamingOptions: [
+      { platform: 'Apple TV+', type: 'Subscription', quality: '4K HDR', url: 'https://tv.apple.com/search?term=Solaris' }
+    ]
+  }
+];
+
+export const INDUSTRY_UPDATES = [
+  {
+    date: 'Winter 2026',
+    tag: 'FESTIVAL ACCLAIM',
+    headline: 'Global festival circuit spotlights South Asian, Korean, and Japanese auteurs alongside 70mm studio epics.'
+  },
+  {
+    date: 'IMAX Special',
+    tag: 'THEATRICAL EVENT',
+    headline: 'Limited worldwide 70mm film print re-issues bring Interstellar and Oppenheimer back to flagship auditoriums.'
+  },
+  {
+    date: 'REGIONAL EXPANSION',
+    tag: 'GLOBAL RECORD',
+    headline: 'Kollywood, Tollywood, and Malayalam cinema break international box office milestones in 80+ countries.'
+  },
+  {
+    date: 'STREAMING MASTER',
+    tag: '4K DOLBY VISION',
+    headline: 'Restored world cinema classics debut in uncompressed 4K HDR with full director commentary tracks.'
+  }
+];
